@@ -1,0 +1,46 @@
+.btn,
+.btn-outline {
+    display: inline-block;
+    min-width: remy(237);
+    height: remy(68);
+    line-height: remy(68);
+    border-radius: remy(40);
+    background-color: $premium-pink;
+
+    font-weight: 600;
+    font-size: 1rem;
+    letter-spacing: 0.05em;
+    color: #f7f7fc;
+    text-align: center;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: $pink-hover;
+}
+
+.btn:focus {
+    background-color: $premium-pink;
+    outline: remy(8) solid $pink-subtle;
+}
+
+.btn-outline {
+    color: $premium-pink;
+    background-color: #fff;
+    border: remy(2) solid $premium-pink;
+    line-height: remy(64);
+}
+
+.btn-outline:hover {
+    color: $pink-hover;
+    border-color: $pink-hover;
+}
+
+.btn-outline:focus {
+    color: $premium-pink;
+    background-color: #fff;
+    border: remy(2) solid $premium-pink;
+    outline: remy(8) solid $pink-subtle;
+}
