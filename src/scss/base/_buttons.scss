@@ -44,3 +44,11 @@
     border: remy(2) solid var(--darkAccent);
     outline: remy(8) solid var(--outBorder);
 }
+
+.search-open {
+    height: remy(50);
+    display: flex;
+    align-items: center;
+    column-gap: remy(6);
+    color: #fff;
+}

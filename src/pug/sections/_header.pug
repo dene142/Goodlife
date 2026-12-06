@@ -1,9 +1,29 @@
 header.header
     // ------navigation
-    .header-nav
+    .header-nav.d-flex
+        .header-nav__content.d-flex
+            a(href="#!").logo Good#[span lyfe]
+            //- nav
+            nav.header-menu.d-flex
+                a(href="#!") Classess
+                a(href="#!") Timetable
+                a(href="#!") Clubs
+                a(href="#!") Nutrition
+                a(href="#!") Free Trial
+
+            .header-nav__btn.d-flex
+                //- button.search
+                button.search-open.d-flex
+                    span Search
+                    img(src="../img/Search", alt="")
+
+                //- button
+                button.btn-outline Login
 
     // ------slider
     .header-slider 
+
+
     h1.h1 hello word
     p.text
         a(href="")  ссылка

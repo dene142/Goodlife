@@ -48,9 +48,10 @@ body {
   height: 100vh;
 }
 
-a {
+button, a {
   color: inherit;
   display: inline-block;
+  font-size: inherit;
 }
 
 a,
@@ -135,7 +136,7 @@ select:-webkit-autofill:focus {
 
 }
 
-.flex-y {
+.d-flex {
   display: flex;
   align-items: center;
 }

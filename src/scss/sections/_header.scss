@@ -1,0 +1,25 @@
+.logo {
+    font-size: remy(40);
+    font-weight: 800;
+    line-height: 1.095;
+    color: #fff;
+    span {
+        color: var(--subAccent);
+    }
+}
+.header-nav {
+    height: remy(101);
+    background-color: var(--accent);
+
+    &__content {
+        justify-content: space-between;
+        width: 100%;
+        max-width: remy(1390);
+        padding-inline: remy(15);
+        margin: 0 auto;
+    }
+
+    &__btn {
+        column-gap: remy(40);
+    }
+}
