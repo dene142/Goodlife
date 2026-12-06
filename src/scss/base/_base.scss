@@ -10,6 +10,20 @@
 
 }
 
+body {
+  --accent: #e43071;
+  --subAccent: #ffc1d8;
+  --outBorder: #ffdae7;
+  --darkAccent: #be285e;
+}
+
+body.green-theme {
+  --accent: #26d68a;
+  --subAccent: #9be8c7;
+  --outBorder: #ffdae7;
+  --darkAccent: #0b9056;
+}
+
 html {
   scroll-behavior: smooth;
 }
@@ -23,6 +37,7 @@ body {
   font-family: 'Poppins';
 
   -webkit-font-smoothing: antialiased;
+  background-color: white;
 
 }
 

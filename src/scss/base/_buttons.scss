@@ -5,7 +5,7 @@
     height: remy(68);
     line-height: remy(68);
     border-radius: remy(40);
-    background-color: $premium-pink;
+    background-color: var(--accent);
 
     font-weight: 600;
     font-size: 1rem;
@@ -18,29 +18,29 @@
 }
 
 .btn:hover {
-    background-color: $pink-hover;
+    background-color: var(--darkAccent);
 }
 
 .btn:focus {
-    background-color: $premium-pink;
-    outline: remy(8) solid $pink-subtle;
+    background-color: var(--accent);
+    outline: remy(8) solid var(--outBorder);
 }
 
 .btn-outline {
-    color: $premium-pink;
+    color: $accent;
     background-color: #fff;
-    border: remy(2) solid $premium-pink;
+    border: remy(2) solid var(--accent);
     line-height: remy(64);
 }
 
 .btn-outline:hover {
-    color: $pink-hover;
-    border-color: $pink-hover;
+    color: var(--darkAccent);
+    border-color: var(--darkAccent);
 }
 
 .btn-outline:focus {
-    color: $premium-pink;
+    color: $accent;
     background-color: #fff;
-    border: remy(2) solid $premium-pink;
-    outline: remy(8) solid $pink-subtle;
+    border: remy(2) solid var(--darkAccent);
+    outline: remy(8) solid var(--outBorder);
 }
