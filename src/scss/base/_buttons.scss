@@ -6,6 +6,7 @@
     line-height: remy(68);
     border-radius: remy(40);
     background-color: var(--accent);
+    flex-shrink: 0;
 
     font-weight: 600;
     font-size: 1rem;
@@ -33,6 +34,13 @@
     line-height: remy(64);
 }
 
+.btn-outline--slim {
+    height: remy(50);
+    line-height: remy(46);
+    min-width: remy(166);
+    font-weight: 400;
+}
+
 .btn-outline:hover {
     color: var(--darkAccent);
     border-color: var(--darkAccent);
@@ -47,8 +55,10 @@
 
 .search-open {
     height: remy(50);
-    display: flex;
-    align-items: center;
     column-gap: remy(6);
     color: #fff;
+    transition: 0.3s;
+    &:hover {
+            opacity: 0.6;
+        }
 }

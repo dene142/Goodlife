@@ -3,23 +3,26 @@
     font-weight: 800;
     line-height: 1.095;
     color: #fff;
+    margin-right: auto;
+
     span {
         color: var(--subAccent);
     }
 }
+
+.header-container {
+    width: 100%;
+    max-width: remy(1390);
+    padding-inline: remy(15);
+    margin: 0 auto;
+}
+
 .header-nav {
     height: remy(101);
     background-color: var(--accent);
 
-    &__content {
-        justify-content: space-between;
-        width: 100%;
-        max-width: remy(1390);
-        padding-inline: remy(15);
-        margin: 0 auto;
-    }
-
     &__btn {
-        column-gap: remy(40);
+        column-gap: remy(38);
+        margin-left: remy(73);
     }
 }

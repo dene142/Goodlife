@@ -1,0 +1,38 @@
+.form-item {
+    position: relative;
+
+    input {
+        width: 100%;
+        display: block;
+        height: remy(50);
+        border: remy(1) solid $secondary3;
+        border-radius: remy(5);
+    }
+}
+
+.search-form {
+    width: 100%;
+    column-gap: remy(70);
+
+    .form-item {
+        width: 100%;
+    }
+
+    .search-btn {
+        position: absolute;
+        left: 0;
+        top: 50%;
+        transform: translateY(-50%);
+    }
+
+    .reset-btn {
+        position: absolute;
+        right: 0;
+        top: 50%;
+        transform: translateY(-50%);
+
+        .svg-xmark {
+            background-color: green;
+        }
+    }
+}

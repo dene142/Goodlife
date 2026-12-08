@@ -1,4 +1,17 @@
-*[class^="icon-"]{
+*[class^="icon-"] {
 	display: inline-block;
 }
 
+.svg-search {
+	background-color: #000;
+	width: remy(45);
+	height: remy(45);
+	fill: var(--accent);
+}
+
+.svg-xmark {
+	background-color: green;
+	width: remy(45);
+	height: remy(45);
+	fill: var(--accent);
+}
