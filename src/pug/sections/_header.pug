@@ -11,14 +11,12 @@ header.header
                 a(href="#!") Nutrition
                 a(href="#!") Free Trial
 
-            .header-nav__btn.d-flex
+            .header-nav__btn.d-flex#search-open
                 //- button.search
                 button.search-open.d-flex
                     span Search
-                    <svg width="21" height="20" viewBox="0 0 21 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <rect y="17.1267" width="8.81988" height="3" rx="1.5" transform="rotate(-44 0 17.1267)" fill="white" />
-                    <circle cx="12.2593" cy="7.86161" r="6.36161" stroke-width="3" stroke="white" />
-                    </svg>
+                    svg.svg-search
+                        use(href="./img/spriteSvg.svg#search")
 
                 //- button
                 button.btn-outline.btn-outline--slim Login
@@ -26,19 +24,16 @@ header.header
         //- header-search
         .header-search-wrapper
             .header-container
-                form.search-form
+                form.search-form#header-search-form
                     .form-item
-                        input(type="text" placeholder="search")
+                        input(type="text" placeholder="search...")
 
-                        button(type="submit").search-btn Search
-                            <svg class="svg-search" width="21" height="20" viewBox="0 0 21 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <rect y="17.1267" width="8.81988" height="3" rx="1.5" transform="rotate(-44 0 17.1267)" fill="white" />
-                            <circle cx="12.2593" cy="7.86161" r="6.36161" stroke-width="3" stroke="white" />
-                            </svg>
+                        button(type="submit").search-btn
+                            svg.svg-search
+                                use(href="./img/spriteSvg.svg#search") 
                         button(type="reset").reset-btn
-                            <svg class="svg-xmark" width="32" height="32" viewBox="0 0 32 32" fill="none"  xmlns="http://www.w3.org/2000/svg">
-                            <path d="M15.9999 14.1153L22.5997 7.51562L24.4853 9.40124L17.8855 16.0009L24.4853 22.6005L22.5997 24.4861L15.9999 17.8865L9.40028 24.4861L7.51465 22.6005L14.1143 16.0009L7.51465 9.40124L9.40028 7.51562L15.9999 14.1153Z" fill="black"/>
-                            </svg>
+                            svg.svg-cross 
+                                use(href="./img/spriteSvg.svg#cross")
 
 
     // ------slider

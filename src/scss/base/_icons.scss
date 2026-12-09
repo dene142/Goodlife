@@ -3,15 +3,13 @@
 }
 
 .svg-search {
-	background-color: #000;
-	width: remy(45);
-	height: remy(45);
-	fill: var(--accent);
+	width: remy(20);
+	height: remy(20);
+	fill: white;
 }
 
-.svg-xmark {
-	background-color: green;
+.svg-cross {
 	width: remy(45);
 	height: remy(45);
-	fill: var(--accent);
+	fill: blue;
 }

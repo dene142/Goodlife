@@ -4,9 +4,16 @@
     input {
         width: 100%;
         display: block;
+        font-size: remy(16);
         height: remy(50);
         border: remy(1) solid $secondary3;
         border-radius: remy(5);
+        color: $secondary1;
+    }
+
+    input::placeholder {
+        font-size: 1rem;
+        color: $secondary3;
     }
 }
 
@@ -18,21 +25,30 @@
         width: 100%;
     }
 
-    .search-btn {
+    .search-btn,
+    .reset-btn {
         position: absolute;
-        left: 0;
         top: 50%;
         transform: translateY(-50%);
+        z-index: 2;
+    }
+
+    .search-btn {
+        left: 0;
+
+        .svg-search {
+            width: remy(35);
+            height: remy(35);
+            // fill: var(--accent);
+        }
     }
 
     .reset-btn {
-        position: absolute;
         right: 0;
-        top: 50%;
-        transform: translateY(-50%);
-
-        .svg-xmark {
-            background-color: green;
-        }
     }
+
+    input {
+        padding-inline: remy(50);
+    }
+
 }
