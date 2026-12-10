@@ -20,6 +20,8 @@
 .header-nav {
     height: remy(101);
     background-color: var(--accent);
+    position: relative;
+    z-index: 4;
 
     &__btn {
         column-gap: remy(38);
