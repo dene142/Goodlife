@@ -61,4 +61,10 @@
     &:hover {
             opacity: 0.6;
         }
+
+    @media (max-width: remy(574)) {
+        span {
+            display: none;
+        }
+    }
 }

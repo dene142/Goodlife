@@ -5,13 +5,18 @@
 			<circle cx="12.2593" cy="7.86161" r="6.36161" stroke-width="3" stroke="currentColor"/>
 		</g>
 	</symbol>
+
 	<symbol viewBox="0 0 32 32" id="cross">
 		<g>
             <path d="M15.9999 14.1153L22.5997 7.51562L24.4853 9.40124L17.8855 16.0009L24.4853 22.6005L22.5997 24.4861L15.9999 17.8865L9.40028 24.4861L7.51465 22.6005L14.1143 16.0009L7.51465 9.40124L9.40028 7.51562L15.9999 14.1153Z" fill="currentColor"/>
 		</g>
 	</symbol>
 
-
+	<symbol width="34" height="23" fill="none" viewBox="0 0 34 23" id="open">
+		<g>
+            <path fill="#000" d="M0 4h34v2H0zm0 6h34v2H0zm0 6h34v2H0z"/>
+		</g>
+	</symbol>
 
 
 

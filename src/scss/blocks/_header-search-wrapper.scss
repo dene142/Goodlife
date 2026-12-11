@@ -1,10 +1,9 @@
 .header-search-wrapper {
     position: absolute;
-    top: 0;
+    top: remy(-20);
     left: 0;
     right: 0;
-    height: remy(101);
-    padding-block: remy(30);
+    padding-block: remy(24);
     background-color: #fff;
     box-shadow: 0 7px 15px rgba(0, 0, 0, .1);
     transition: 0.3s;
@@ -12,5 +11,12 @@
     &.search-form--open {
         top: remy(101);
         z-index: 2;
+    }
+    
+    @media (max-width: remy(991)) {
+        padding-block: remy(16);
+        &.search-form--open {
+                top: remy(64);
+            }
     }
 }
