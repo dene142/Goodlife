@@ -21,6 +21,22 @@
     }
 
     @media (max-width: remy(991)) {
+        width: remy(320);
+        height: 100%;
+        margin-left: auto;
+        flex-direction: column;
+        padding-block: remy(40);
+        row-gap: remy(12);
+        background-color: var(--accent);
+
+        a {
+            font-size: remy(20);
+        }
+    }
+}
+
+#header-menu {
+    @media (max-width: remy(991)) {
         position: fixed;
         z-index: 10;
         top: 0;
@@ -29,15 +45,10 @@
         left: 0;
         transform: translateX(110%);
         transition: 0.3s;
-        background-color: var(--accent);
-        flex-direction: column;
-        padding-block: remy(40);
-        row-gap: remy(12);
-        a {
-            font-size: remy(20);
-        }
+        background-color: rgba(255,255,255,0.7);
     }
 }
-.header-menu.active {
+
+#header-menu.active {
     transform: translateX(0);
 }
