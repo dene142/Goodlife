@@ -1,5 +1,7 @@
-.h1, .h2, .h4 {
-    font-weight: 800;
+.h1,
+.h2,
+.h4 {
+    font-weight: 700;
     font-size: remy(70);
     line-height: 1.1;
 }
@@ -8,7 +10,8 @@
     font-size: remy(60);
 }
 
-.h3, .h5 {
+.h3,
+.h5 {
     font-weight: 600;
     font-size: remy(48);
     line-height: 1.1;
@@ -20,4 +23,20 @@
 
 .h5 {
     font-size: remy(38);
+}
+
+.accent-span {
+    color: var(--subAccent) !important;
+}
+
+@media (max-width: remy(1199)) {
+    .h1 {
+        font-size: remy(54);
+    }
+}
+
+@media (max-width: remy(767)) {
+    .h1 {
+        font-size: remy(32);
+    }
 }
