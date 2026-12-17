@@ -19,6 +19,7 @@
 
 .h4 {
     font-size: remy(40);
+    line-height: 1.5;
 }
 
 .h5 {
@@ -27,6 +28,10 @@
 
 .accent-span {
     color: var(--subAccent) !important;
+}
+
+.txt-accent {
+    color: var(--accent) !important;
 }
 
 @media (max-width: remy(1199)) {
@@ -38,5 +43,9 @@
 @media (max-width: remy(767)) {
     .h1 {
         font-size: remy(32);
+    }
+
+    .h4 {
+        line-height: 1.2;
     }
 }
