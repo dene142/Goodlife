@@ -138,6 +138,17 @@ select:-webkit-autofill:focus {
 
 }
 
+*.section-pb {
+  padding-block: remy(64) remy(71);
+  @media (max-width: remy(991)) {
+    padding-block: remy(50) remy(60);
+  }
+
+  @media (max-width: remy(767)) {
+    padding-block: remy(35) remy(23);
+  }
+}
+
 .d-flex {
   display: flex;
   align-items: center;
@@ -153,7 +164,7 @@ select:-webkit-autofill:focus {
     padding-inline: remy(30);
   }
 
-    @media (max-width: remy(767)) {
-      padding-inline: remy(16);
-    }
+  @media (max-width: remy(767)) {
+    padding-inline: remy(16);
+  }
 }
