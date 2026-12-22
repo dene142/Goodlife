@@ -15,13 +15,15 @@ body {
   --subAccent: #ffc1d8;
   --outBorder: #ffdae7;
   --darkAccent: #be285e;
+  --decoreColor: #f8c5d7;
 }
 
 body.green-theme {
   --accent: #26d68a;
   --subAccent: #9be8c7;
-  --outBorder: #ffdae7;
+  --outBorder: #a1e7c9;
   --darkAccent: #0b9056;
+  --decoreColor: #86e4bc;
 }
 
 html {
@@ -140,6 +142,7 @@ select:-webkit-autofill:focus {
 
 *.section-pb {
   padding-block: remy(64) remy(71);
+
   @media (max-width: remy(991)) {
     padding-block: remy(50) remy(60);
   }
@@ -166,5 +169,30 @@ select:-webkit-autofill:focus {
 
   @media (max-width: remy(767)) {
     padding-inline: remy(16);
+
+  }
+}
+
+@media (max-width: remy(767)) {
+  .h1 {
+    font-size: remy(32);
+  }
+
+  .h2 {
+    font-size: remy(42);
+  }
+
+  .h3 {
+    font-size: remy(26);
+  }
+
+  .h4 {
+    line-height: 1.2;
+  }
+
+
+
+  .subtitle {
+    font-size: remy(16);
   }
 }
