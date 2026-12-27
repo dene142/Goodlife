@@ -1,5 +1,67 @@
 .social {
+    padding-top: remy(61);
+    padding-bottom: remy(71);
     position: relative;
     height: remy(500);
+    text-align: center;
     background-color: #ededed;
+
+    .h4 {
+        margin-bottom: remy(18);
+    }
+
+    @media (max-width: remy(991)) {
+        padding-top: remy(44);
+        padding-bottom: remy(66);
+    }
+}
+
+.social-content {
+    column-gap: remy(93);
+    justify-content: center;
+
+    @media (max-width: remy(991)) {
+        column-gap: remy(27);
+    }
+}
+
+.social-item {
+    width: remy(110);
+    // height: remy(110);
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s;
+
+    svg {
+        width: remy(30);
+        height: remy(30);
+        color: var(--accent);
+        fill: var(--accent);
+        transition: 0.3s;
+    }
+
+    &:hover {
+        background-color: var(--accent);
+
+        svg {
+            color: #fff;
+            fill: #fff;
+        }
+    }
+
+    @media (max-width: remy(991)) {
+        width: remy(75);
+    }
+}
+
+.svg-facebook {
+    width: remy(15);
+}
+
+.svg-youtube {
+    width: remy(25);
 }

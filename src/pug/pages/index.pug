@@ -1,7 +1,9 @@
 extends ../layouts/layout.pug
 
 block content
+	//- ======= Header =========
 	include ../sections/_header.pug
+	//- ======= Main ===========
 	main.main
 		include ../sections/_result.pug
 		include ../sections/_cta.pug
@@ -9,8 +11,10 @@ block content
 		include ../sections/_stories.pug
 		include ../sections/_app.pug
 		include ../sections/_social.pug
+	//- ======= Footer ==========
+	include ../sections/_footer.pug
 	
 	
 	
 block variables
-	-var title = "Page";
+	-var title = "GoodLife";

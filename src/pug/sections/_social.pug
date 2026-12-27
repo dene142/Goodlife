@@ -1,1 +1,26 @@
+mixin socialItem(className, iconSrc)
+    //- ====== single icon ===========
+    a.social-item(href="#!")
+        svg(class="svg-"+className)
+            use(href="./img/"+iconSrc)
+
+//- ===== social ===========
 section.social
+    h2.h4.txt-accent Social
+        //- ======== social content ============
+    .social-content.d-flex
+        +socialItem("facebook", "spriteSvg.svg#facebook-f")
+        +socialItem("youtube", "spriteSvg.svg#youtube1")
+        +socialItem("instagram", "spriteSvg.svg#instagram")
+            //- ====== single icon ===========
+            //- a.social-item(href="#!")
+            //-     svg.svg-facebook
+            //-         use(href="./img/spriteSvg.svg#facebook")
+            //- //- ====== single icon ===========
+            //- a.social-item(href="#!")
+            //-     svg.svg-youtube
+            //-         use(href="./img/spriteSvg.svg#youtube")
+            //- //- ====== single icon ===========
+            //- a.social-item(href="#!")
+            //-     svg.svg-instagram
+            //-         use(href="./img/spriteSvg.svg#instagram")
